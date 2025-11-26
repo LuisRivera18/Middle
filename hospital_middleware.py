@@ -75,6 +75,7 @@ def get_current_master():
     with NODO_MAESTRO_LOCK:
         return NODO_MAESTRO
 
+# funcion
 def set_master(new_master_id):
     global NODO_MAESTRO, SOY_EL_MAESTRO
     with NODO_MAESTRO_LOCK:
